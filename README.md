@@ -54,6 +54,7 @@ falling crane loads and vans without brakes. Win several in a row and the reward
 <p align="center"><img src="pictures/villains.jpg" alt="Axiom, Gorvath the Titan and Baron Malgrave" width="100%"></p>
 
 **Axiom**, the machine that thinks. **Gorvath the Titan**, stronger than any wall. **Baron Malgrave**, lord of storm and iron.
+Beat the Baron in the last mission and an ending waits for you.
 
 ## The city
 
