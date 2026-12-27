@@ -2,7 +2,7 @@
 
 - WASD move, Shift sprint, Space jump, Alt walk
 - X zip to a ledge or point
-- T start a mission, order food, talk to an islander or enter the workshop; G eat the carried snack; U upgrades; P photo mode; M map
+- T start a mission, order food, talk to an islander or enter the workshop; G eat the carried snack; U upgrades; M map
 - Right mouse pull, C shockwave, V shield
 - Hold left mouse to tether, release on the upswing to launch
 - Two causeways lead north from the quay: to Cinder Isle in the west (missions 21-25) and Hollow Key in the east (26-30). Missions 31-40 use the city and both islands. A passage under the motorway at the south end of Meridian Avenue leads to the countryside, Larkmere Vale (missions 41-50). Both islands can be visited at any time
@@ -19,7 +19,7 @@
 - He earns one upgrade point per level and two from level 16 on: 24 by level 20, enough for all 24 upgrades
 - H shows or hides the controls on screen. Every prompt names keys or gamepad buttons, whichever was used last
 
-Y calls the other hero to a fight (gamepad: LT + D-pad right). He swings or flies in, fights beside you for
+Y calls another hero to a fight (gamepad: LT + D-pad right). He swings or flies in, fights beside you for
 about 25 seconds and leaves by himself; Y again sends him home. He rests for a minute and a half in between and stays
 away from stealth stages, ring races and chases. The enemy you fight, the last one standing and every boss are
 yours to beat.
@@ -33,7 +33,7 @@ yours to beat.
 
 ## Tony Storm
 
-Q opens the hero wheel. Tony Storm is a
+Q opens the hero wheel; 1, 2 and 3 choose in it at once. Tony Storm is a
 harbour rescue pilot in a wine-red and gold rocket suit. Rockets in the boots and in a pack on the back carry him.
 
 - Tony does not climb walls: he flies up. E take off or cut the rockets, Space rise, Ctrl sink, Shift faster, hold left mouse to fly at full speed where you look, Z barrel roll
@@ -51,36 +51,56 @@ harbour rescue pilot in a wine-red and gold rocket suit. Rockets in the boots an
   and pushes everybody near off their feet. A boss cannot be beaten by the shield alone
 - L sends out the rescue pulse (gamepad: LT + D-pad up): whoever needs help within 160 m is shown through walls. When all is calm he hears the next call for help further off
 - When he falls hard with cold rockets, the suit lights them just above the ground. It takes a fifth of the charge and rests 12 seconds
+- P calls the Breakwater, his giant armour (gamepad: hold D-pad left): twenty parts fly over from the Beacon and close round him. It takes the blows in his place until its strength is gone and strikes much harder; C stamps the ground with both fists. P sends it off again. It is too big for indoors
 - Tab lets the Stormfront loose once fighting has charged it (gamepad: LB + Y)
 - N sends out the storm sight: for six seconds enemies, loads he can lift and mission places within 60 m show through walls. It costs nothing, but rests for twelve seconds
 - His paint is chosen in the pause menu
 
+## Chris Thunder
+
+The third hero in the wheel (Q): the storm keeper with the great axe Cloudsplitter, in wine red and gold with a
+short mantle. Lightning carries him.
+
+- He flies as Tony does: E take off or land, Space rise, Ctrl sink, Shift faster, hold left mouse to fly at full speed where you look. A flash throws him up from the ground
+- F swings the axe at whoever is close, and shoots sparks at whoever is further away. The last blow of a string sends a spark on to the next enemy
+- Right mouse throws the axe: it flies from one enemy to the next, up to five, and comes back to his hand (LB)
+- X chain lightning, from one enemy to the next (D-pad right)
+- J cyclone where you look: it draws enemies in, lifts them and throws them down (LB + D-pad right)
+- K lightning from the sky on up to three enemies, in any weather, on five in a thunderstorm (LB + right stick click)
+- C thunderclap: everybody close by is thrown back (Y)
+- V whirling axe: it turns round him and stops blows and shots (right stick click)
+- Ctrl + F skyfall: axe first onto the street, with a bolt beside him (LT + X)
+- Tab Tempest, once fighting has charged it: bolts fall on everybody round him, then he brings the axe down (LB + Y)
+- Left click on a drone's dot sends the axe at it; left click on a heavy loose thing lifts it, the next click throws it
+- Rain gives him strength: his energy comes back faster in it. N shows who is about through walls, L finds who needs help
+- He has no upgrades: all he can do is there from the start
+
 ## Gamepad
 
-| Button | In play | In menus | On the map | In photo mode |
-|---|---|---|---|---|
-| Left stick | move, a light tilt walks | choose | cursor | move the camera |
-| Right stick | look | | move the map | turn the camera |
-| Left stick click | sprint | | | move faster |
-| Right stick click | shield | | | |
-| A | jump | select | set or clear the waypoint | rise |
-| B | dodge | back | close | leave |
-| X | punch | | | take the picture |
-| Y | shockwave | | | hide the panel |
-| LB, RB | pull, glide | turn the upgrade pages | zoom out, in | |
-| LT, RT | dive or let go, tether and drone snare | | | LT sinks |
-| D-pad up | interact or try again; **hold** to eat the snack | choose | | choose a setting |
-| D-pad down | map; **hold** for upgrades | choose | close | choose a setting |
-| D-pad left | control list; **hold** for photo mode | choose or change | | change it |
-| D-pad right | zip | choose or change | | change it |
-| LT + D-pad left | storm sight or field sense | | | |
-| LT + D-pad up | rescue pulse or coil launch | | | |
-| LB + D-pad right | rocket barrage or iron cuffs | | | |
-| LB + right stick click | lightning or scrap storm | | | |
-| LB + Y | Stormfront or magnetar | | | |
-| LT + D-pad right | call the other hero to a fight | | | |
-| Menu | pause | back | close | leave |
-| View | reset | | | |
+| Button | In play | In menus | On the map |
+|---|---|---|---|
+| Left stick | move, a light tilt walks | choose | cursor |
+| Right stick | look | | move the map |
+| Left stick click | sprint | | |
+| Right stick click | shield | | |
+| A | jump | select | set or clear the waypoint |
+| B | dodge | back | close |
+| X | punch | | |
+| Y | shockwave | | |
+| LB, RB | pull, glide | turn the upgrade pages | zoom out, in |
+| LT, RT | dive or let go, tether and drone snare | | |
+| D-pad up | interact or try again; **hold** to eat the snack | choose | |
+| D-pad down | map; **hold** for upgrades | choose | close |
+| D-pad left | control list; **hold** to call the Breakwater | choose or change | |
+| D-pad right | zip | choose or change | |
+| LT + D-pad left | storm sight or field sense | | |
+| LT + D-pad up | rescue pulse or coil launch | | |
+| LB + D-pad right | rocket barrage or iron cuffs | | |
+| LB + right stick click | lightning or scrap storm | | |
+| LB + Y | Stormfront or magnetar | | |
+| LT + D-pad right | call another hero to a fight | | |
+| Menu | pause | back | close |
+| View | reset | | |
 
 All other buttons are taken, so three directions of the D-pad do a second thing when held for a third of a
 second. Their tap counts when the button is let go.
