@@ -3,7 +3,7 @@
 <p align="center"><b>Three heroes. One city. Fifty missions.</b><br>
 Swing between the towers of Port Meridian, fly out over the harbour, and stand up to villains, giant beasts and war machines.</p>
 
-<p align="center"><a href="https://github.com/mtalha86/superhero-game-download/releases/latest/download/Super-Guardians-Setup.exe"><img src="pictures/download.png" alt="Download for Windows" width="450"></a></p>
+<p align="center"><a href="https://github.com/mtalha86/super-guardians/releases/latest/download/Super-Guardians-Setup.exe"><img src="pictures/download.png" alt="Download for Windows" width="450"></a></p>
 
 ## Play in three steps
 
@@ -13,7 +13,7 @@ Swing between the towers of Port Meridian, fly out over the harbour, and stand u
 
 The very first start takes a few minutes, because the game prepares its pictures for your PC. After that it starts much faster.
 
-Rather no installer? Take [the zip](https://github.com/mtalha86/superhero-game-download/releases/latest/download/Super-Guardians-Windows.zip), unpack it and start `SuperGuardians.exe`.
+Rather no installer? Take [the zip](https://github.com/mtalha86/super-guardians/releases/latest/download/Super-Guardians-Windows.zip), unpack it and start `SuperGuardians.exe`.
 
 <p align="center"><img src="pictures/film.webp" alt="Peter swings and Tony flies through the city" width="80%"></p>
 
