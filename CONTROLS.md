@@ -1,5 +1,14 @@
 # Controls
 
+**All powers come back fast:** energy fills again within two to three seconds, most powers are ready after about a second,
+and the Tab power one second after it ends.
+
+**O is the greatest power of each hero** (gamepad: LB + D-pad left):
+
+- Tony, **Daybreak**: his tower shoots a column of golden light out of the sky onto the place he looks at. Look around and it follows
+- Peter, **Steel dragon**: a dragon of bridge steel breaks out of the street and hunts his enemies, one after the other
+- Chris, **Skycleaver**: his axe grows as tall as a house and splits the street open before him
+
 - WASD move, Shift sprint, Space jump, Alt walk
 - X zip to a ledge or point
 - T start a mission, order food, talk to an islander or enter the workshop; G eat the carried snack; U upgrades; M map
@@ -13,8 +22,8 @@
 - J iron cuffs: hold to mark up to six enemies, let go and bands of steel clamp them down. Heavy ones get loose sooner, a boss almost at once
 - K scrap storm: loose metal circles the engineer, wears down whoever comes close and stops drone shots; K again hurls it where you aim
 - L coil launch: copper coils fling him a long way where you look, from the ground or the air, and he can swing or glide on. Enemies he lands among fall over
-- N field sense: for six seconds enemies, loads and mission places show through walls in copper, and the next blow in that time is dodged by itself. It costs nothing, but rests for twelve seconds
-- Tab magnetar, once fighting has charged it: loose things and enemies are drawn in, then one great burst throws them outwards
+- N field sense: for six seconds enemies, loads and mission places show through walls in copper, and the next blow in that time is dodged by itself. It costs nothing and is soon ready again
+- Tab magnetar: loose things and enemies are drawn in, then one great burst throws them outwards
 - None of these harm people in the street, their things, or what a mission needs. All are there from the start; six upgrades on his page make them stronger
 - He earns one upgrade point per level and two from level 16 on: 24 by level 20, enough for all 24 upgrades
 - H shows or hides the controls on screen. Every prompt names keys or gamepad buttons, whichever was used last
@@ -37,7 +46,7 @@ Q opens the hero wheel; 1, 2 and 3 choose in it at once. Tony Storm is a
 harbour rescue pilot in a wine-red and gold rocket suit. Rockets in the boots and in a pack on the back carry him.
 
 - Tony does not climb walls: he flies up. E take off or cut the rockets, Space rise, Ctrl sink, Shift faster, hold left mouse to fly at full speed where you look, Z barrel roll
-- Ctrl + F plunge, right mouse arc lance, X gulls (hold to mark several targets), J rocket barrage at up to six marked targets (LB + D-pad right), K lightning on a marked target in a thunderstorm (LB + right stick click), C squall, V storm shield
+- Ctrl + F plunge, right mouse arc lance, X gulls (hold to mark several targets), J rocket barrage, twenty rockets at up to six marked targets (LB + D-pad right), K the Comet, one great missile that flattens a street corner; in a thunderstorm K calls lightning (LB + right stick click), C squall, V storm shield
 - Left click on a drone's dot: a rocket from his wrist clamps on to the drone and drives it into whatever is near the aim, where both blow up. Large machines take three and are stunned
 - F strikes close by and fires small guided rockets from afar or in flight
 - Left click on a heavy loose thing close by lifts it, the next click throws it, right mouse sets it down
@@ -50,10 +59,10 @@ harbour rescue pilot in a wine-red and gold rocket suit. Rockets in the boots an
   lightning that jumps on to two more; shots of drones go back to whoever fired. Raised at the last moment it bursts
   and pushes everybody near off their feet. A boss cannot be beaten by the shield alone
 - L sends out the rescue pulse (gamepad: LT + D-pad up): whoever needs help within 160 m is shown through walls. When all is calm he hears the next call for help further off
-- When he falls hard with cold rockets, the suit lights them just above the ground. It takes a fifth of the charge and rests 12 seconds
-- P calls the Breakwater, his giant armour (gamepad: hold D-pad left): twenty parts fly over from the Beacon and close round him. It takes the blows in his place until its strength is gone and strikes much harder; C stamps the ground with both fists. P sends it off again. It is too big for indoors
-- Tab lets the Stormfront loose once fighting has charged it (gamepad: LB + Y)
-- N sends out the storm sight: for six seconds enemies, loads he can lift and mission places within 60 m show through walls. It costs nothing, but rests for twelve seconds
+- When he falls hard with cold rockets, the suit lights them just above the ground. It takes a fifth of the charge and rests 4 seconds
+- P calls the Breakwater, his giant armour (gamepad: hold D-pad left): twenty parts fly over from the Beacon and close round him. It takes the blows in his place until its strength is gone and strikes much harder; C stamps the ground with both fists, J fires the broadside, twenty-four heavy missiles from its shoulders, and the right mouse button holds the golden beam of its chest, which goes through everybody in its way. P sends it off again. It is too big for indoors
+- Tab lets the Stormfront loose: lightning on everybody round him (gamepad: LB + Y)
+- N sends out the storm sight: for six seconds enemies, loads he can lift and mission places within 60 m show through walls. It costs nothing and is soon ready again
 - His paint is chosen in the pause menu
 
 ## Chris Thunder
@@ -63,14 +72,14 @@ short mantle. Lightning carries him.
 
 - He flies as Tony does: E take off or land, Space rise, Ctrl sink, Shift faster, hold left mouse to fly at full speed where you look. A flash throws him up from the ground
 - F swings the axe at whoever is close, and shoots sparks at whoever is further away. The last blow of a string sends a spark on to the next enemy
-- Right mouse throws the axe: it flies from one enemy to the next, up to five, and comes back to his hand (LB)
-- X chain lightning, from one enemy to the next (D-pad right)
+- Right mouse throws the axe: it flies from one enemy to the next, up to nine, and comes back to his hand (LB)
+- X chain lightning, through up to twelve enemies (D-pad right)
 - J cyclone where you look: it draws enemies in, lifts them and throws them down (LB + D-pad right)
-- K lightning from the sky on up to three enemies, in any weather, on five in a thunderstorm (LB + right stick click)
+- K seven bolts from the sky, in any weather, twelve in a thunderstorm (LB + right stick click)
 - C thunderclap: everybody close by is thrown back (Y)
 - V whirling axe: it turns round him and stops blows and shots (right stick click)
 - Ctrl + F skyfall: axe first onto the street, with a bolt beside him (LT + X)
-- Tab Tempest, once fighting has charged it: bolts fall on everybody round him, then he brings the axe down (LB + Y)
+- Tab Tempest: bolts fall on everybody round him, then he brings the axe down (LB + Y)
 - Left click on a drone's dot sends the axe at it; left click on a heavy loose thing lifts it, the next click throws it
 - Rain gives him strength: his energy comes back faster in it. N shows who is about through walls, L finds who needs help
 - He has no upgrades: all he can do is there from the start
@@ -96,8 +105,9 @@ short mantle. Lightning carries him.
 | LT + D-pad left | storm sight or field sense | | |
 | LT + D-pad up | rescue pulse or coil launch | | |
 | LB + D-pad right | rocket barrage or iron cuffs | | |
-| LB + right stick click | lightning or scrap storm | | |
-| LB + Y | Stormfront or magnetar | | |
+| LB + right stick click | Comet, bolts or scrap storm | | |
+| LB + Y | Stormfront, magnetar or Tempest | | |
+| LB + D-pad left | the greatest power | | |
 | LT + D-pad right | call another hero to a fight | | |
 | Menu | pause | back | close |
 | View | reset | | |

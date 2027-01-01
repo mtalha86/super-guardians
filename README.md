@@ -29,7 +29,7 @@ Change between them at any time, or call a friend into a fight.
 | | |
 |:---:|:---:|
 | <img src="pictures/breakwater.jpg" alt="The Breakwater, Tony's giant armour"> | <img src="pictures/chris_tempest.jpg" alt="The Tempest: bolts fall round Chris"> |
-| **The Breakwater.** Press P and twenty parts fly over from the tower and close round Tony: a giant armour for giant enemies. | **The Tempest.** When fighting has charged it, Chris calls the whole storm down on everybody round him. |
+| **The Breakwater.** Press P and twenty parts fly over from the tower and close round Tony: a giant armour with heavy missiles and a golden beam, for giant enemies. | **The Tempest.** Chris calls the whole storm down on everybody round him, and a second later he can do it again. |
 
 ## Something is always happening
 
